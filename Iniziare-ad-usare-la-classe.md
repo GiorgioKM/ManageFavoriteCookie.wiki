@@ -1,0 +1,33 @@
+#### Sommario
+:arrow_right: [Istanziare la classe](#istanziare-la-classe)
+
+:arrow_right: [Aggiungere/Rimuovere un preferito](#)
+
+***
+
+## Istanziare la classe
+
+Una volta inclusa la classe nel progetto, occorre come prima cosa istanziarla con il seguente codice:
+
+```php
+$ManageFavoriteCookie = new ManageFavoriteCookie('favorite', [
+	'add' => '<span class="icon-heart"></span>',
+	'remove' => '<span class="icon-heart-empty"></span>',
+]);
+```
+
+Se si vuole utilizzarla globalmente è anche possibile impostare la variabile direttamente come globale:
+
+```php
+$GLOBALS['ManageFavoriteCookie'] = new ManageFavoriteCookie;
+```
+
+## Aggiungere/Rimuovere un preferito
+
+Per poter aggiungere/rimuovere un preferito, occorre richiamare il metodo sul post o sulla pagina dove si vuole far comparire il codice html. Quindi è necessario richiamare il metodo `$ManageFavoriteCookie->render(<ITEM_ID>)`.
+
+```php
+$ManageFavoriteCookie->render(6);
+```
+
+Il metodo `render` richiede un parametro di tipo integer. Questo può essere l'ID del post, della pagina o qualsiasi ID si vuole far memorizzare dalla classe all'interno dei preferiti. Il tutto verrà salvato come cookie di sessione.
