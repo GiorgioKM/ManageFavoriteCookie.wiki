@@ -3,6 +3,8 @@
 
 :arrow_right: [Aggiungere/Rimuovere un preferito](#aggiungererimuovere-un-preferito)
 
+:arrow_right: [Ottenere un array con tutti gli ID dei preferiti](#aggiungererimuovere-un-preferito)
+
 ***
 
 ## Istanziare la classe
