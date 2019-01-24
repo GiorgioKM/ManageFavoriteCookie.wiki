@@ -7,7 +7,7 @@
 
 ## Istanziare la classe
 
-Una volta inclusa la classe nel progetto, occorre come prima cosa istanziarla con il seguente codice:
+Una volta inclusa la classe nel progetto, occorre come prima cosa istanziare la classe tramite il costruttore `__construct($cookie_name, $text_or_icons_for_favorite = array())`:
 
 ```php
 $ManageFavoriteCookie = new ManageFavoriteCookie('favorite', [
@@ -19,8 +19,12 @@ $ManageFavoriteCookie = new ManageFavoriteCookie('favorite', [
 Se si vuole utilizzarla globalmente è anche possibile impostare la variabile direttamente come globale:
 
 ```php
-$GLOBALS['ManageFavoriteCookie'] = new ManageFavoriteCookie;
+$GLOBALS['ManageFavoriteCookie'] = new ManageFavoriteCookie('favorite');
 ```
+
+#### Il costruttore accetta solo 2 parametri:
+* **$cookie_name**: _String_ - _Obbligatorio_. E' il nome del cookie di sessione che la classe utilizzerà per salvare le informazioni
+* **$text_or_icons_for_favorite**: _Array_ - _Facoltativo_. Sovrascrive il risultato HTML per le funzioni di aggiunta/rimozione del preferito.
 
 ## Aggiungere/Rimuovere un preferito
 
