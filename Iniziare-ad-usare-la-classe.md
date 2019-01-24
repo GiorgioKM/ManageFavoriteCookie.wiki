@@ -48,7 +48,7 @@ E' possibile ottenere una lista con tutti gli ID salvati nel cookie di sessione,
 $ManageFavoriteCookie->getIDsAsArray();
 ```
 
-l'array avrà questa struttura:
+L'array avrà questa struttura:
 ```php
 Array
 (
