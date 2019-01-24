@@ -39,3 +39,5 @@ $ManageFavoriteCookie->render(6);
 Il metodo `render` richiede un parametro di tipo integer. Questo può essere l'ID del post, della pagina o qualsiasi ID si vuole far memorizzare dalla classe all'interno dei preferiti. Il tutto verrà salvato come cookie di sessione.
 
 Sarà poi compito della classe stampare il codice relativo per l'aggiunta o la rimozione del preferito.
+
+## Ottenere un array con tutti gli ID dei preferiti
