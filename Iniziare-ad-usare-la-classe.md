@@ -63,6 +63,8 @@ Array
 ## Filtro per operazioni AJAX personalizzate
 
 Quando l'utente esegue un click con il mouse sull'evento di aggiunta o rimozione del preferito, lo script Javascript richiama via AJAX una funzione PHP per le operazioni di aggiornamento sul cookie di sessione. E' possibile, dopo aver svolto le operazioni della classe, aggiungere ulteriore codice per eseguire eventuali istruzioni personalizzate del preferito aggiunto o rimosso.
+Il codice verrà eseguito come ultima operazione, prima di inviare una risposta JSON alla richiesta AJAX.
+
 Nel file `functions.php` aggiungere la chiamata `add_action` in questo modo:
 
 ```php
@@ -72,3 +74,5 @@ add_action('mfc_custom_ajax', function($item_id) {
     ...
 });
 ```
+
+`$item_id` è l'ID dell'oggetto ottenuto tramite l'evento click nel codice HTML renderizzato dal metodo `$ManageFavoriteCookie->render(<ITEM_ID>)`.
