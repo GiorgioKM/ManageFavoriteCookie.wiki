@@ -5,6 +5,8 @@
 
 :arrow_right: [Ottenere un array con tutti gli ID dei preferiti](#ottenere-un-array-con-tutti-gli-id-dei-preferiti)
 
+:arrow_right: [Filtro per operazioni AJAX personalizzate](#)
+
 ***
 
 ## Istanziare la classe
@@ -57,3 +59,5 @@ Array
     [2] => 2
 )
 ```
+
+## Filtro per operazioni AJAX personalizzate
