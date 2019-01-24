@@ -41,3 +41,19 @@ Il metodo `render` richiede un parametro di tipo integer. Questo può essere l'I
 Sarà poi compito della classe stampare il codice relativo per l'aggiunta o la rimozione del preferito.
 
 ## Ottenere un array con tutti gli ID dei preferiti
+
+E' possibile ottenere una lista con tutti gli ID salvati nel cookie di sessione, tramite il metodo `$ManageFavoriteCookie->getIDsAsArray()`.
+
+```php
+$ManageFavoriteCookie->getIDsAsArray();
+```
+
+l'array avrà questa struttura:
+```php
+Array
+(
+    [0] => 46
+    [1] => 68
+    [2] => 2
+)
+```
