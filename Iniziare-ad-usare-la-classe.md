@@ -1,7 +1,7 @@
 #### Sommario
 :arrow_right: [Istanziare la classe](#istanziare-la-classe)
 
-:arrow_right: [Aggiungere/Rimuovere un preferito](#)
+:arrow_right: [Aggiungere/Rimuovere un preferito](#aggiungererimuovere-un-preferito)
 
 ***
 
