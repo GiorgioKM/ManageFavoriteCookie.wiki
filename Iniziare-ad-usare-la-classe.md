@@ -5,7 +5,7 @@
 
 :arrow_right: [Ottenere un array con tutti gli ID dei preferiti](#ottenere-un-array-con-tutti-gli-id-dei-preferiti)
 
-:arrow_right: [Filtro per operazioni AJAX personalizzate](#)
+:arrow_right: [Filtro per operazioni AJAX personalizzate](#filtro-per-operazioni-ajax-personalizzate)
 
 ***
 
@@ -61,3 +61,14 @@ Array
 ```
 
 ## Filtro per operazioni AJAX personalizzate
+
+Quando l'utente esegue un click con il mouse sull'evento di aggiunta o rimozione del preferito, lo script Javascript richiama via AJAX una funzione PHP per le operazioni di aggiornamento sul cookie di sessione. E' possibile, dopo aver svolto le operazioni della classe, aggiungere ulteriore codice per eseguire eventuali istruzioni personalizzate del preferito aggiunto o rimosso.
+Nel file `functions.php` aggiungere la chiamata `add_action` in questo modo:
+
+```php
+add_action('mfc_custom_ajax', function($item_id) {
+    ...
+    codice aggiuntivo
+    ...
+});
+```
